@@ -23,6 +23,14 @@
       "download": {
         "version": "1.0.0",
         "sha256": "8ec2b689833e6f01ba2f8d19688788c3358fec3954557084be515bf2465eb2ba"
+      },
+      "standaloneApk": {
+        "name": "掌上电击枪",
+        "file": "rope_maker-v1.2.0.apk",
+        "version": "1.2.0",
+        "packageName": "com.profans.pulseprank.palm",
+        "size": 422721,
+        "sha256": "d9846f74268abac852f602d3a4cf2cd5a437bafa13b2929f974ea97545413e9f"
       }
     }
   ]
