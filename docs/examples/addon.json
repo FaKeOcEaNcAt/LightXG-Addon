@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "sample_counter",
+  "name": "计数器示例",
+  "description": "仅供参照的清单，不是已收录的插件。",
+  "category": "functional",
+  "version": "1.0.0",
+  "entry": "src/index.html",
+  "license": "MIT",
+  "capabilities": []
+}
