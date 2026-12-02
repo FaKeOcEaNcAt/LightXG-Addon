@@ -7,5 +7,6 @@
   "version": "1.0.0",
   "entry": "src/index.html",
   "license": "MIT",
-  "capabilities": []
+  "capabilities": [],
+  "permissions": []
 }
