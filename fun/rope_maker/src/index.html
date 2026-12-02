@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>掌上电击枪</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>掌上电击枪</h1>
+      <p>今天又要电哪个爱叫妈妈的绳匠呢~</p>
+    </header>
+    <section class="stage" aria-label="虚拟电击枪">
+      <span class="status" id="status">待机</span>
+      <canvas id="stage" aria-hidden="true"></canvas>
+    </section>
+    <section class="settings" aria-label="放电设置">
+      <label class="setting">
+        <span>电弧强度</span><output id="strengthValue" for="strength">65%</output>
+        <input type="range" id="strength" min="0" max="100" value="65">
+      </label>
+      <label class="setting">
+        <span>脉冲频次</span><output id="frequencyValue" for="frequency">6 Hz</output>
+        <input type="range" id="frequency" min="1" max="32" value="6">
+      </label>
+      <label class="sound"><span>电弧音效</span><input type="checkbox" id="sound" checked></label>
+    </section>
+    <footer>
+      <button id="trigger" type="button" aria-describedby="hint">⚡ 按下放电</button>
+      <p id="hint">点按一次 · 长按连续</p>
+    </footer>
+  </main>
+  <audio id="tap" preload="auto" src="assets/arc_tap.wav"></audio>
+  <audio id="slow" preload="auto" src="assets/arc_slow.wav" loop></audio>
+  <audio id="medium" preload="auto" src="assets/arc_medium.wav" loop></audio>
+  <audio id="fast" preload="auto" src="assets/arc_fast.wav" loop></audio>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "rope_maker",
+  "name": "绳匠专用",
+  "description": "掌上电击枪模拟器。点按或长按放电，播放本地电弧动画和音效。",
+  "category": "fun",
+  "version": "1.0.0",
+  "entry": "src/index.html",
+  "license": "MIT",
+  "capabilities": [],
+  "permissions": []
+}

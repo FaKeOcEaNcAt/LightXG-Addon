@@ -12,6 +12,14 @@
         "version": "1.0.0",
         "sha256": "acff77b55084e89235c16e48ba8dafaafae4e65c4e87ec26cda4f973d86933c5"
       }
+    },
+    {
+      "id": "rope_maker",
+      "category": "fun",
+      "name": "绳匠专用",
+      "packageName": "com.profans.lightxg.addon.rope_maker",
+      "description": "离线趣味电弧模拟，包含本地动画和音效。",
+      "permissions": []
     }
   ]
 }
