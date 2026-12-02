@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+  <title>敲木鱼</title>
+</head>
+<body>
+  <main>
+    <section class="panel" aria-label="敲木鱼">
+      <div class="kicker">歇一会儿</div>
+      <h1>敲木鱼</h1>
+      <p class="subtitle">点一下，听一声木音。</p>
+      <p class="counter"><strong id="count">0</strong><span>次敲击</span></p>
+      <button class="wood" id="wood" type="button" aria-label="敲一下木鱼">
+        <span class="rim" aria-hidden="true"></span>
+        <span class="cut" aria-hidden="true"></span>
+      </button>
+      <div class="controls">
+        <button class="pill" id="mute" type="button" aria-pressed="false">声音开启</button>
+        <button class="pill" id="reset" type="button">重置计数</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

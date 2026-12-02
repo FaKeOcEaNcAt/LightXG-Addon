@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "wooden_fish",
+  "name": "敲木鱼",
+  "description": "轻点木鱼，听清脆木音，给自己一分钟放松。",
+  "category": "fun",
+  "version": "1.0.0",
+  "entry": "src/index.html",
+  "license": "MIT",
+  "runtime": {
+    "apiVersion": 1
+  },
+  "capabilities": [],
+  "permissions": []
+}
