@@ -10,6 +10,7 @@ other/<插件代号>/          其它插件
 
 每个插件的文件位于自己的目录。若提供独立 APK，放在该插件目录下的 `PluginAPK/`，不能代替源码。
 
+- [已收录插件索引](index.json)（供 App 插件商店读取）
 - [Addon 开发规范](docs/addon-development.md)
 - [Addon 仓库规范](docs/addon-repository.md)
 - [插件申请规范](docs/addon-submission.md)
